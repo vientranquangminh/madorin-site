@@ -37,7 +37,7 @@ When something below needs your permission, Madorin asks only when you use the f
 
 Madorin only reads health data, and only the kinds you allow in Health Connect. It never writes, uploads or shares it, never uses it for ads, and keeps it out of Android's cloud backup. If you allow reading in the background, that is only to keep your widget up to date. You can stop access at any time in Health Connect.
 
-Madorin's use of information received from Health Connect follows the [Health Connect Permissions policy](https://support.google.com/googleplay/android-developer/answer/9888170), including the Limited Use requirements.
+Madorin's use of information received from Health Connect follows the [Health Connect Permissions policy](https://support.google.com/googleplay/android-developer/answer/16558241), including the Limited Use requirements.
 
 ## What leaves your phone
 

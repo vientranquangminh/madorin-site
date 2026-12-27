@@ -37,7 +37,7 @@ Mục nào cần quyền thì Madorin chỉ hỏi khi bạn dùng đến tính n
 
 Madorin chỉ đọc dữ liệu sức khỏe, và chỉ đọc những loại bạn cho phép trong Health Connect. Ứng dụng không ghi, không tải lên, không chia sẻ, không dùng cho quảng cáo, và không đưa dữ liệu này vào bản sao lưu đám mây của Android. Nếu bạn cho phép đọc trong nền, việc đó chỉ để widget luôn cập nhật. Bạn có thể tắt quyền bất cứ lúc nào trong Health Connect.
 
-Việc Madorin dùng thông tin nhận từ Health Connect tuân theo [chính sách về quyền của Health Connect](https://support.google.com/googleplay/android-developer/answer/9888170?hl=vi), gồm cả các yêu cầu về Giới hạn sử dụng (Limited Use).
+Việc Madorin dùng thông tin nhận từ Health Connect tuân theo [chính sách về quyền của Health Connect](https://support.google.com/googleplay/android-developer/answer/16558241?hl=vi), gồm cả các yêu cầu về Giới hạn sử dụng (Limited Use).
 
 ## Dữ liệu nào rời khỏi máy
 

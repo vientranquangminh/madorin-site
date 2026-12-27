@@ -37,7 +37,7 @@ permalink: /th/privacy/
 
 Madorin อ่านข้อมูลสุขภาพเท่านั้น และอ่านเฉพาะประเภทที่คุณอนุญาตใน Health Connect แอปไม่เขียน ไม่อัปโหลด ไม่แชร์ ไม่ใช้เพื่อโฆษณา และไม่รวมไว้ในข้อมูลสำรองบนคลาวด์ของ Android หากคุณอนุญาตให้อ่านในเบื้องหลัง ก็เพื่อให้วิดเจ็ตเป็นปัจจุบันเท่านั้น คุณหยุดการเข้าถึงได้ทุกเมื่อใน Health Connect
 
-การใช้ข้อมูลที่ได้รับจาก Health Connect ของ Madorin เป็นไปตาม[นโยบายสิทธิ์ของ Health Connect](https://support.google.com/googleplay/android-developer/answer/9888170?hl=th) รวมถึงข้อกำหนดการใช้งานแบบจำกัด (Limited Use)
+การใช้ข้อมูลที่ได้รับจาก Health Connect ของ Madorin เป็นไปตาม[นโยบายสิทธิ์ของ Health Connect](https://support.google.com/googleplay/android-developer/answer/16558241?hl=th) รวมถึงข้อกำหนดการใช้งานแบบจำกัด (Limited Use)
 
 ## อะไรออกจากโทรศัพท์
 

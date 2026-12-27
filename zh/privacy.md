@@ -37,7 +37,7 @@ permalink: /zh/privacy/
 
 Madorin 只读取健康数据，而且只读取你在 Health Connect 中允许的种类。它不会写入、上传或分享这些数据，不会用于广告，也不会放进 Android 的云端备份。如果你允许在后台读取，那只是为了让小组件保持最新。你可以随时在 Health Connect 中停止访问。
 
-Madorin 对来自 Health Connect 的信息的使用，遵守 [Health Connect 权限政策](https://support.google.com/googleplay/android-developer/answer/9888170?hl=zh-Hans)，包括其中的“有限使用”（Limited Use）要求。
+Madorin 对来自 Health Connect 的信息的使用，遵守 [Health Connect 权限政策](https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-Hans)，包括其中的“有限使用”（Limited Use）要求。
 
 ## 哪些数据会离开手机
 

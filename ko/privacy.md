@@ -37,7 +37,7 @@ permalink: /ko/privacy/
 
 Madorin은 건강 데이터를 읽기만 하며, 헬스 커넥트에서 허용한 종류만 읽습니다. 기록하거나 업로드하거나 공유하지 않고, 광고에 쓰지 않으며, Android 클라우드 백업에도 넣지 않습니다. 백그라운드 읽기를 허용해도 위젯을 최신으로 유지하는 데만 씁니다. 접근은 언제든 헬스 커넥트에서 중단할 수 있습니다.
 
-헬스 커넥트에서 받은 정보는 제한적 사용(Limited Use) 요건을 포함한 [헬스 커넥트 권한 정책](https://support.google.com/googleplay/android-developer/answer/9888170?hl=ko)에 따라 사용합니다.
+헬스 커넥트에서 받은 정보는 제한적 사용(Limited Use) 요건을 포함한 [헬스 커넥트 권한 정책](https://support.google.com/googleplay/android-developer/answer/16558241?hl=ko)에 따라 사용합니다.
 
 ## 휴대전화 밖으로 나가는 것
 

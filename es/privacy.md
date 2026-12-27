@@ -37,7 +37,7 @@ Cuando algo necesita tu permiso, Madorin solo lo pide al usar esa función. Pued
 
 Madorin solo lee datos de salud, y solo los tipos que permites en Health Connect. Nunca los escribe, los sube ni los comparte, no los usa para anuncios y los excluye de la copia en la nube de Android. Si permites la lectura en segundo plano, es solo para mantener el widget al día. Puedes cortar el acceso cuando quieras en Health Connect.
 
-El uso que hace Madorin de la información recibida de Health Connect cumple la [política de permisos de Health Connect](https://support.google.com/googleplay/android-developer/answer/9888170?hl=es), incluidos los requisitos de uso limitado (Limited Use).
+El uso que hace Madorin de la información recibida de Health Connect cumple la [política de permisos de Health Connect](https://support.google.com/googleplay/android-developer/answer/16558241?hl=es), incluidos los requisitos de uso limitado (Limited Use).
 
 ## Qué sale de tu teléfono
 
