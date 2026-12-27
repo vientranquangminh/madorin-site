@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% assign here = site.data.languages | where: "code", page.lang | first %}
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}{% unless page.link == '/' %} · Madorin{% endunless %}</title>
+  <meta name="description" content="{{ page.description }}">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
+  {% for l in site.data.languages %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ l.root | append: page.link | absolute_url }}">
+  {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ page.link | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <a class="brand" href="{{ here.root | append: '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="36" height="36">Madorin</a>
+  <details>
+    <summary aria-label="{{ here.menu }}: {{ here.name }}">{{ here.name }}</summary>
+    <nav aria-label="{{ here.menu }}">
+      {% for l in site.data.languages %}<a href="{{ l.root | append: page.link | relative_url }}" lang="{{ l.code }}" hreflang="{{ l.code }}"{% if l.code == page.lang %} aria-current="true"{% endif %}>{{ l.name }}</a>
+      {% endfor %}
+    </nav>
+  </details>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+  <a href="{{ here.root | append: '/support/' | relative_url }}">{{ here.support }}</a>
+  <a href="{{ here.root | append: '/privacy/' | relative_url }}">{{ here.privacy }}</a>
+  <a href="{{ here.root | append: '/terms/' | relative_url }}">{{ here.terms }}</a>
+  <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+</footer>
+</body>
+</html>

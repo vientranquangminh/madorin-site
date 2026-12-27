@@ -1,0 +1,7 @@
+- {code: en, name: English, root: "", support: Support, privacy: Privacy, terms: Terms, menu: Language}
+- {code: vi, name: Tiếng Việt, root: /vi, support: Hỗ trợ, privacy: Quyền riêng tư, terms: Điều khoản, menu: Ngôn ngữ}
+- {code: ja, name: 日本語, root: /ja, support: サポート, privacy: プライバシー, terms: 利用規約, menu: 言語}
+- {code: zh, name: 简体中文, root: /zh, support: 支持, privacy: 隐私, terms: 条款, menu: 语言}
+- {code: ko, name: 한국어, root: /ko, support: 지원, privacy: 개인정보, terms: 약관, menu: 언어}
+- {code: th, name: ไทย, root: /th, support: ความช่วยเหลือ, privacy: ความเป็นส่วนตัว, terms: ข้อกำหนด, menu: ภาษา}
+- {code: es, name: Español, root: /es, support: Ayuda, privacy: Privacidad, terms: Condiciones, menu: Idioma}
