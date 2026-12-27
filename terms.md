@@ -37,7 +37,7 @@ Pro is sold through Google Play as a monthly or yearly subscription, or as one p
 
 ## What Madorin is not for
 
-Weather, health and medicine widgets are for information only. They can be late or wrong. Don't rely on them for medical decisions, to time important medicine or for your safety. Calendar and almanac pages, such as lucky hours, are for interest and tradition only.
+Weather and health widgets are for information only. They can be late or wrong. Don't rely on them for medical decisions or for your safety. Calendar and almanac pages, such as lucky hours, are for interest and tradition only.
 
 ## The app as it is
 

@@ -37,7 +37,7 @@ Pro được bán qua Google Play theo gói tháng, gói năm, hoặc trả mộ
 
 ## Không nên dựa vào Madorin để làm gì
 
-Widget thời tiết, sức khỏe và uống thuốc chỉ để tham khảo, có thể chậm hoặc sai. Đừng dựa vào chúng để quyết định việc chữa bệnh, canh giờ các loại thuốc quan trọng hay giữ an toàn cho mình. Các trang lịch và lịch vạn niên, như giờ hoàng đạo, chỉ mang tính tham khảo và truyền thống.
+Widget thời tiết và sức khỏe chỉ để tham khảo, có thể chậm hoặc sai. Đừng dựa vào chúng để quyết định việc chữa bệnh hay giữ an toàn cho mình. Các trang lịch và lịch vạn niên, như giờ hoàng đạo, chỉ mang tính tham khảo và truyền thống.
 
 ## App được cung cấp như hiện có
 

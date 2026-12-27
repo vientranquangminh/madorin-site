@@ -37,7 +37,7 @@ Pro se vende en Google Play como suscripción mensual o anual, o con un pago ún
 
 ## Para qué no sirve Madorin
 
-Los widgets del tiempo, de salud y de medicación son solo informativos. Pueden retrasarse o equivocarse. No dependas de ellos para decisiones médicas, para la hora de una medicación importante ni para tu seguridad. Las páginas de almanaque, como las horas propicias, son solo una curiosidad y una tradición.
+Los widgets del tiempo y de salud son solo informativos. Pueden retrasarse o equivocarse. No dependas de ellos para decisiones médicas ni para tu seguridad. Las páginas de almanaque, como las horas propicias, son solo una curiosidad y una tradición.
 
 ## La aplicación tal como es
 

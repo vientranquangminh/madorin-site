@@ -12,7 +12,7 @@ permalink: /vi/privacy/
 Cập nhật lần cuối: 27 tháng 12, 2026
 {: .date}
 
-Chính sách này áp dụng cho ứng dụng Android Madorin (`com.madorin.app`) và các trang web này. Madorin không có quảng cáo, không theo dõi và không cần tài khoản. Những gì bạn tạo và những gì widget đọc đều ở lại trên máy bạn, trừ vài thứ nêu ở mục "Dữ liệu nào rời khỏi máy". Chúng tôi không bán dữ liệu của bạn.
+Chính sách này áp dụng cho ứng dụng Android Madorin (`com.madorin.app`) và các trang web này. Madorin không có quảng cáo và không cần tài khoản. Những gì bạn tạo và những gì widget đọc đều ở lại trên máy bạn, trừ vài thứ nêu ở mục "Dữ liệu nào rời khỏi máy". Chúng tôi không bán dữ liệu của bạn.
 {: .lead}
 
 ## Madorin đọc những gì
@@ -23,7 +23,7 @@ Mục nào cần quyền thì Madorin chỉ hỏi khi bạn dùng đến tính n
 
 | Dữ liệu | Để làm gì | Đi đâu |
 |---|---|---|
-| Chữ, ảnh, nhãn dán và phông bạn thêm, cùng việc cần làm, thói quen và giờ uống thuốc | Để hiện trên widget và hình nền của bạn | Ở lại trên máy |
+| Chữ, ngày tháng, ảnh, nhãn dán và phông bạn thêm, cùng việc cần làm và thói quen | Để hiện trên widget và hình nền của bạn | Ở lại trên máy |
 | Health Connect: số bước, quãng đường, năng lượng hoạt động, nhịp tim và giấc ngủ, của hôm nay và sáu ngày trước | Để hiện trên widget sức khỏe bạn thêm | Ở lại trên máy |
 | Sự kiện lịch | Để hiện việc sắp tới | Ở lại trên máy |
 | Tên bài, nghệ sĩ và ảnh bìa của nhạc đang phát, qua quyền truy cập thông báo | Để hiện trên widget Đang phát. Madorin không đọc thông báo của bạn | Ở lại trên máy |
@@ -43,6 +43,7 @@ Việc Madorin dùng thông tin nhận từ Health Connect tuân theo [chính s�
 
 - **Thời tiết.** Để hiện thời tiết trên widget và hình nền, Madorin gửi tọa độ và độ cao của thành phố bạn chọn, hoặc vị trí đã làm tròn của bạn, đến [Viện Khí tượng Na Uy](https://www.met.no/en/About-us/privacy) (MET Norway).
 - **Mua hàng.** Google Play xử lý thanh toán, chúng tôi không thấy thông tin thẻ của bạn. [RevenueCat](https://www.revenuecat.com/privacy) kiểm tra giao dịch giúp chúng tôi. Dịch vụ này nhận một mã ngẫu nhiên của ứng dụng, lịch sử mua hàng trong Madorin và thông tin cơ bản về máy như phiên bản Android.
+- **Cách dùng app và lỗi.** Khi bật chia sẻ, [Firebase của Google](https://firebase.google.com/support/privacy) (Analytics và Crashlytics) nhận thông tin bạn mở trang nào, dùng loại widget và hình nền nào, việc bạn đã mua Pro, và báo cáo lỗi kèm tên máy cùng phiên bản Android. Dịch vụ này dùng mã ngẫu nhiên của ứng dụng và suy ra khu vực gần đúng từ địa chỉ IP. Dịch vụ không bao giờ nhận chữ, ảnh, dữ liệu sức khỏe hay mã quảng cáo của bạn. Các widget sức khỏe, tâm trạng, ngày dự kiến và ngày chay được đếm chung, không nói rõ là widget nào. Bạn có thể tắt trong Cài đặt, mục "Giúp Madorin tốt hơn". Ở Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, mục này tắt cho đến khi bạn tự bật.
 - **Mẫu mới.** Madorin tải các mẫu theo mùa từ [Firebase Hosting của Google](https://firebase.google.com/support/privacy). Yêu cầu tải không chứa gì về bạn hay thiết kế của bạn.
 - **Đánh giá và cập nhật.** Google Play hiện thẻ đánh giá và bản cập nhật theo [chính sách của Google](https://policies.google.com/privacy?hl=vi).
 - **Đọc thành tiếng.** Thẻ học được đọc bằng dịch vụ giọng nói bạn chọn trên máy. Một số dịch vụ giọng nói cần mạng và có chính sách riêng.
@@ -61,6 +62,8 @@ Nếu bạn bật sao lưu của Android, Google có thể giữ vài cài đặ
 ## Dữ liệu được giữ bao lâu và cách xóa
 
 Dữ liệu trên máy còn đó cho đến khi bạn xóa trong Madorin, xóa bộ nhớ của app hoặc gỡ app. Gỡ app sẽ xóa hết, trừ ảnh và tệp sao lưu bạn đã tự lưu.
+
+Google giữ báo cáo lỗi 90 ngày và dữ liệu sử dụng của một thiết bị tối đa 14 tháng. Khi bạn tắt "Giúp Madorin tốt hơn", app ngừng gửi báo cáo mới, xóa các báo cáo lỗi chưa gửi và đặt lại mã Analytics ngẫu nhiên trên máy.
 
 Google và RevenueCat giữ hồ sơ mua hàng theo chính sách của họ và theo luật. Muốn chúng tôi xóa hồ sơ mua hàng của bạn ở RevenueCat, hoặc email bạn đã gửi, hãy viết đến địa chỉ bên dưới. Việc xóa này không hủy gói thuê bao. Bạn có thể hủy gói trong Google Play.
 

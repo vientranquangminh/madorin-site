@@ -12,7 +12,7 @@ permalink: /es/privacy/
 Última actualización: 27 de diciembre de 2026
 {: .date}
 
-Esta política se aplica a la aplicación para Android Madorin (`com.madorin.app`) y a estas páginas web. Madorin no tiene anuncios, ni analítica, ni cuentas. Lo que creas y lo que leen los widgets se queda en tu teléfono, salvo lo que se indica en «Qué sale de tu teléfono». No vendemos tus datos.
+Esta política se aplica a la aplicación para Android Madorin (`com.madorin.app`) y a estas páginas web. Madorin no tiene anuncios ni cuentas. Lo que creas y lo que leen los widgets se queda en tu teléfono, salvo lo que se indica en «Qué sale de tu teléfono». No vendemos tus datos.
 {: .lead}
 
 ## Qué lee Madorin
@@ -23,7 +23,7 @@ Cuando algo necesita tu permiso, Madorin solo lo pide al usar esa función. Pued
 
 | Qué | Para qué | Adónde va |
 |---|---|---|
-| Textos, fotos, pegatinas y fuentes que añades, y tus tareas, hábitos y horas de medicación | Para mostrarlos en tus widgets y fondos | Se queda en tu teléfono |
+| Textos, fechas, fotos, pegatinas y fuentes que añades, y tus tareas y hábitos | Para mostrarlos en tus widgets y fondos | Se queda en tu teléfono |
 | Health Connect: pasos, distancia, calorías activas, frecuencia cardiaca y sueño, de hoy y de los seis días anteriores | Para mostrarlos en los widgets de salud que añades | Se queda en tu teléfono |
 | Eventos del calendario | Para mostrar lo próximo | Se queda en tu teléfono |
 | Título, artista y portada de la música que suena, mediante el acceso a notificaciones | Para mostrarlo en el widget «En reproducción». Madorin no lee tus notificaciones | Se queda en tu teléfono |
@@ -43,6 +43,7 @@ El uso que hace Madorin de la información recibida de Health Connect cumple la 
 
 - **El tiempo.** Para los widgets y fondos del tiempo, Madorin envía las coordenadas y la altitud de la ciudad elegida, o tu ubicación redondeada, al [Instituto Meteorológico de Noruega](https://www.met.no/en/About-us/privacy) (MET Norway).
 - **Las compras.** Google Play gestiona el pago y nunca vemos los datos de tu tarjeta. [RevenueCat](https://www.revenuecat.com/privacy) comprueba la compra por nosotros. Recibe un identificador aleatorio de la aplicación, tu historial de compras en Madorin y datos básicos del dispositivo, como la versión de Android.
+- **El uso de la aplicación y los fallos.** Si compartes estos datos, [Firebase de Google](https://firebase.google.com/support/privacy) (Analytics y Crashlytics) recibe qué páginas abres, qué tipos de widgets y fondos usas, que compraste Pro e informes de fallos con el modelo de tu teléfono y la versión de Android. Usa identificadores aleatorios de la aplicación y deduce tu zona aproximada a partir de tu dirección IP. Nunca recibe tus textos, fotos ni datos de salud, ni un identificador de publicidad. Los widgets de salud, estado de ánimo, fecha prevista y días vegetarianos se cuentan juntos, sin decir cuál es. Puedes desactivarlo en Ajustes, «Ayuda a mejorar Madorin». En el Espacio Económico Europeo, el Reino Unido y Suiza está desactivado hasta que lo actives.
 - **Los diseños nuevos.** Madorin descarga diseños de temporada desde [Firebase Hosting de Google](https://firebase.google.com/support/privacy). La petición no contiene nada sobre ti ni sobre tus diseños.
 - **Las reseñas y actualizaciones.** Google Play muestra la tarjeta de reseña y las actualizaciones según la [política de privacidad de Google](https://policies.google.com/privacy?hl=es).
 - **La lectura en voz alta.** Las tarjetas de estudio las lee el servicio de voz elegido en tu teléfono. Algunos funcionan en línea y tienen su propia política.
@@ -61,6 +62,8 @@ Si la copia de seguridad de Android está activada, Google puede guardar ajustes
 ## Cuánto se guardan los datos y cómo borrarlos
 
 Los datos de tu teléfono siguen ahí hasta que los borras en Madorin, borras el almacenamiento de la aplicación o la desinstalas. Al desinstalarla se elimina todo, salvo las imágenes y copias que guardaste tú.
+
+Google conserva los informes de fallos 90 días y los datos de uso de un dispositivo hasta 14 meses. Al desactivar «Ayuda a mejorar Madorin» se dejan de enviar informes, se borran los informes de fallos aún no enviados y se restablece el identificador aleatorio de Analytics de tu teléfono.
 
 Google y RevenueCat conservan los registros de compra según sus políticas y la ley. Para pedirnos que borremos tu registro de compra en RevenueCat, o un correo que enviaste, escribe a la dirección de abajo. Borrarlo no cancela la suscripción. Puedes cancelarla en Google Play.
 

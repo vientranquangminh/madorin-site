@@ -12,7 +12,7 @@ permalink: /privacy/
 Last updated: 27 December 2026
 {: .date}
 
-This policy covers the Android app Madorin (`com.madorin.app`) and these web pages. Madorin has no ads, no analytics and no accounts. What you make and what widgets read stays on your phone, apart from the few things listed under "What leaves your phone". We don't sell your data.
+This policy covers the Android app Madorin (`com.madorin.app`) and these web pages. Madorin has no ads and no accounts. What you make and what widgets read stays on your phone, apart from the few things listed under "What leaves your phone". We don't sell your data.
 {: .lead}
 
 ## What Madorin reads
@@ -23,7 +23,7 @@ When something below needs your permission, Madorin asks only when you use the f
 
 | What | Why | Where it goes |
 |---|---|---|
-| Text, photos, stickers and fonts you add, and your to-dos, habits and medicine times | To show them in your widgets and wallpapers | Stays on your phone |
+| Text, dates, photos, stickers and fonts you add, and your to-dos and habits | To show them in your widgets and wallpapers | Stays on your phone |
 | Health Connect: steps, distance, active calories, heart rate and sleep, for today and the six days before | To show them in the health widgets you add | Stays on your phone |
 | Calendar events | To show what's next | Stays on your phone |
 | Title, artist and cover of the music that is playing, through notification access | To show it in the Now playing widget. Madorin does not read your notifications | Stays on your phone |
@@ -43,6 +43,7 @@ Madorin's use of information received from Health Connect follows the [Health Co
 
 - **Weather.** For weather widgets and wallpapers, Madorin sends the coordinates and height of the city you chose, or your rounded location, to the [Norwegian Meteorological Institute](https://www.met.no/en/About-us/privacy) (MET Norway).
 - **Purchases.** Google Play handles payment, and we never see your card details. [RevenueCat](https://www.revenuecat.com/privacy) checks your purchase for us. It receives a random app ID, your purchase history for Madorin and basic device details such as the Android version.
+- **App usage and crashes.** When sharing is on, [Google's Firebase](https://firebase.google.com/support/privacy) (Analytics and Crashlytics) receives which pages you open, which kinds of widgets and wallpapers you use, that you bought Pro, and crash reports with your phone model and Android version. It uses random app IDs and works out your approximate area from your IP address. It never receives your texts, photos or health data, or an advertising ID. Health, mood, due date and vegetarian day widgets are counted together without saying which one. You can turn this off in Settings, "Help improve Madorin". In the European Economic Area, the United Kingdom and Switzerland it stays off until you turn it on.
 - **New designs.** Madorin downloads seasonal designs from [Google's Firebase Hosting](https://firebase.google.com/support/privacy). The request carries nothing about you or your designs.
 - **Reviews and updates.** Google Play shows the review card and app updates under [Google's privacy policy](https://policies.google.com/privacy).
 - **Reading aloud.** Flashcards are read by the speech service chosen on your phone. Some speech services work online under their own policy.
@@ -61,6 +62,8 @@ If Android backup is on, Google may keep simple app settings, such as your theme
 ## How long data is kept and how to delete it
 
 Data on your phone stays until you delete it in Madorin, clear the app's storage or uninstall it. Uninstalling removes it all, except pictures and backup files you saved yourself.
+
+Google keeps crash reports for 90 days and usage data about a device for up to 14 months. Turning off "Help improve Madorin" stops new reports, deletes crash reports that weren't sent yet and resets the random Analytics ID on your phone.
 
 Google and RevenueCat keep purchase records as their policies and the law require. To ask us to delete your purchase record at RevenueCat, or an email you sent, write to the address below. Deleting it does not cancel a subscription. You can cancel in Google Play.
 
